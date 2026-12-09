@@ -5,7 +5,7 @@ Multiphysics simulations, microfluidic cooling, resilient Edge AI, and space pro
 **Unified Technical Portfolio Across Microfluidic Hardware, Space Propulsion, Solar Optics, Energy Storage, Biomedical Microrobotics, Molecular Computing, and Resilient Edge AI.**
 
 * **Author:** Zulfiqar al-Zaman
-* **Zenodo Archive (DOI):** `[https://doi.org/10.5281/zenodo.24989751]`
+* **Zenodo Archive (DOI):** `[ https://doi.org/10.5281/zenodo.24989751 ]`
 
 ---
 
